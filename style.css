@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    max-width: 850px;
+    padding: 16px;
+    margin: auto;
+}
+
+.container .header{
+    text-align: center;
+    padding: 12px;
+    
+
+
+}
+
+.container .header .startBtn{
+    width: 80px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: green;
+    color: white;
+    text-align: center;
+
+}
+
+.container .content{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.container .content .num-table{
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+}
+
+.container .content .num-table .cell{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+
+}
+
+.container .content .sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container .content .sidebar .timer{
+    border-radius: 6px;
+    color: black;
+    font-weight: bold;
+}
+
+.container .history h2{
+    text-align: center;
+    padding: 20px 0;
+}
+
+.container .history table {
+  border: 1px solid #000;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.container .history th, .container .history td{
+    padding: 12px 20px;
+    border: 1px solid #000;
+}
+
+.container .history th:nth-child(1),
+.container .history td:nth-child(1) {
+    width: 60px;
+    text-align: center;
+}
+
+.container .history th:nth-child(2),
+.container .history td:nth-child(2),
+.container .history th:nth-child(3),
+.container .history td:nth-child(3) {
+    width: calc((100% - 60px) / 2);
+}
